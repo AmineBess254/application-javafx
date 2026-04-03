@@ -38,7 +38,6 @@ public class LoginController {
 
     @FXML
     private Label labelPassword;
-
     @FXML
     void changerMdp(ActionEvent event) {
 
@@ -54,6 +53,7 @@ public class LoginController {
     void seConnecter(ActionEvent event) {
         String email = champId.getText();
         String password = champPassword.getText();
+
 
         System.out.println("email: " + email);
         System.out.println("password: " + password);
